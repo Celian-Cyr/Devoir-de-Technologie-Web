@@ -1,0 +1,169 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family:'Calibri', Times, serif;
+    font-size: 25px;
+    background-color: white;
+}
+header{
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 40px;
+    box-sizing: border-box;
+    position: fixed;
+      background-color: rgb(255, 223, 196);
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+     text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    
+}
+nav ul:hover{
+     color:red;
+}
+#home{
+    display: flex;
+     padding-bottom: 140px;
+    background-color: rgb(255, 223, 196);
+}
+.blabla-home{
+    padding-left: 90px;
+   
+}
+h1,h2,h3{
+    font-family:'TImes Roman', Times, serif;
+}
+h2,h3{
+    font-weight: 200;
+}
+.home-titre{
+    width: 400px;
+}
+.home-text{
+    width: 500px;
+    font-size: 20px;
+}
+.boutton-home{
+
+}
+.first-boutton{
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    border-color: red;
+    padding: 10px;
+    border-radius: 7px;
+}
+.second-boutton{
+    text-decoration: none;
+    color: red;
+    background-color: white;
+    border-color: red;
+    padding: 10px;
+    border-radius: 7px;
+}
+.tete-du-chef{
+    margin-left: 25%;
+    background-color: red;
+}
+section{
+    padding-top: 100px;
+}
+.services-catalogue{
+    display:flex;
+}
+
+.catalogue{
+    width: 200px; 
+    border: 2px solid red; 
+    padding: 20px;
+    margin-right: 5% ; 
+    margin-left: 10% ; 
+    background: white;
+}
+.section-titre{
+    width: 500px;
+    padding-left: 30%;
+}
+h2{
+     text-align: center;
+    margin-bottom: 40px;
+    color: #222
+    width: 500px;
+}
+ h3{
+    color: #222;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+p{
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 2;
+    font-size: 15px;
+
+}
+
+.learn-more {
+    color: red;
+    text-decoration: none;
+    font-weight: bold; 
+    margin-top: 10px;
+     font-size: 15px;
+}
+.blabla-about{
+    display: flex;
+    flex-wrap: wrap;
+}
+.comp{
+    padding-left: 500 ;
+    width: 500px;
+}
+.comp-title{
+    display: flex;
+}
+#about span{
+    border-radius: 40%;
+    color: white;
+    background-color: red;
+}
+.agents{
+    display: flex;
+    margin-right: 20% ; 
+    margin-left: 5% ;  
+}
+.agent{
+    width: 200px;
+}
+.tete{
+    width: 200px;
+    height: 100px;   
+    
+}
+.dernier{
+    display: flex;
+}
+.fin{
+    margin-left: 10px;
+    margin-right: 40px;
+}
+.btn{
+     text-decoration: none;
+    color: white;
+    background-color: red;
+    border-color: red;
+    padding-left: 60px;
+    padding-right: 60px;
+    border-radius: 7px;
+}
+#footer{
+    display: flex;
+}
